@@ -39,8 +39,8 @@ async def welcome(request: Request):
     next_url = request.query_params.get("next", "")
 
     # Dynamic counts
-    from app.core.gardiner import GARDINER_TRANSLITERATION
     from app.api.explore import _load_expanded_sites
+    from app.core.gardiner import GARDINER_TRANSLITERATION
     sign_count = len(GARDINER_TRANSLITERATION)
     landmark_count = len(_load_expanded_sites())
     story_count = len(load_all_stories())

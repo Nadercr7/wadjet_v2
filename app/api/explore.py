@@ -13,6 +13,7 @@ import asyncio
 import contextlib
 import json
 import logging
+import re as _re
 import threading
 from collections import OrderedDict
 from functools import lru_cache
@@ -306,8 +307,6 @@ def _fuzzy_find_slug(slug: str) -> str | None:
         return best_slug
     return None
 
-
-import re as _re
 
 _WIKI_THUMB_RE = _re.compile(r"/(\d+)px-([^/]+)$")
 

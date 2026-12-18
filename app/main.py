@@ -183,6 +183,7 @@ async def lifespan(app: FastAPI):
         # Also check for SQLite corruption (common on HF Spaces after crashes).
         try:
             from sqlalchemy import text as sa_text
+
             from app.db.database import engine as db_engine
 
             async with db_engine.begin() as conn:

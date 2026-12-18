@@ -86,7 +86,7 @@ def _send_sync(
         response = messaging.send_each_for_multicast(message, app=app)
         sent += response.success_count
         failed += response.failure_count
-        for (token, ref), result in zip(batch, response.responses):
+        for (token, ref), result in zip(batch, response.responses, strict=False):
             if not result.success and _should_prune(result.exception):
                 try:
                     ref.delete()
