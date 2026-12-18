@@ -8,12 +8,15 @@ app_port: 7860
 pinned: true
 ---
 
+![Read the glyphs](overview.png)
+
+# Wadjet · Web
+
+The repository retains its original v2 address. The current application is labeled **v3 Beta**. [Case study](https://nadercr7.github.io/work/wadjet_v2/) · [Android companion](https://github.com/Nadercr7/wadjet_android)
+
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=220&section=header&text=𓂀%20WADJET&fontSize=72&fontColor=D4AF37&fontAlignY=35&desc=Egyptian%20Heritage%20Platform%20%E2%80%94%20v3%20Beta&descSize=18&descColor=C4A265&descAlignY=55&animation=fadeIn" width="100%" />
 
-<br/>
 
 <p>
 <strong>Scan hieroglyphs · Translate inscriptions · Explore 260+ landmarks · Learn from Thoth · Read interactive Egyptian stories</strong>
